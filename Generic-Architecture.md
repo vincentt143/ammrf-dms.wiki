@@ -4,7 +4,7 @@ The DMS is a multi-tier distributed system based on Java EE frameworks. It uses 
 # Main components
 Although it may be deployed in several ways, with minor or major changes, the overall picture of the DMS can be illustrated by the following diagram
 
-
+![](https://github.com/vincentt143/ammrf-dms/blob/master/system-architecture.png)
 
 (It is worth noticing that the SVN repository code actually contains a particular instantiation of this configuration; names in italic will correspond to name maven modules in the source when appropriate; hopefully this document will show developers how to change it to fit other requirements.)
 
